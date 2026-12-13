@@ -1,0 +1,27 @@
+# Data: keep only the data dictionary
+data/*
+!data/README.md
+
+# Model weights and checkpoints
+outputs/
+*.pt
+*.bin
+*.safetensors
+best-*/
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS
+.DS_Store
+._*

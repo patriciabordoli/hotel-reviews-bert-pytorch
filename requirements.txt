@@ -1,0 +1,9 @@
+# Preinstalled on Kaggle notebooks; needed only to run elsewhere
+torch>=2.3
+transformers>=4.44
+scikit-learn
+pandas
+numpy
+matplotlib
+wandb
+huggingface_hub
