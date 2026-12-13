@@ -4,6 +4,8 @@ BETO, a Spanish BERT, fine-tuned with a hand-written PyTorch training loop to cl
 
 **Key result:** on the same 2,647 test reviews, fine-tuned BETO reaches **0.893 accuracy and κ 0.755** on three classes, against 0.829 and 0.615 for fastText. F1 on the hard neutral class rises from 0.40 to 0.56.
 
+**Model on the Hugging Face Hub:** [patriciabordoli/beto-hotel-reviews-sentiment](https://huggingface.co/patriciabordoli/beto-hotel-reviews-sentiment)
+
 ## Why this project
 
 The original project used BETO only to re-check the reviews fastText got wrong. Here the transformer is trained on the task itself, and the question is whether it fixes the hard case: neutral, 3-star reviews.
@@ -54,7 +56,7 @@ Training (4 epochs, about 1.7 minutes each on a Kaggle T4 GPU):
 
 ## Stack
 
-Python · PyTorch · Hugging Face Transformers · Weights & Biases · scikit-learn · Kaggle Notebooks · R (data export)
+Python · PyTorch · Hugging Face Transformers and Hub · Weights & Biases · scikit-learn · Kaggle Notebooks · R (data export)
 
 ## Reproduce
 
